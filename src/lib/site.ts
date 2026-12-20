@@ -3,10 +3,10 @@ import type { ProjectCategory } from "@/types/database";
 export const STUDIO_NAME = "HJ Interior";
 export const STUDIO_TAGLINE = "Quiet Architecture & Timeless Interiors";
 export const STUDIO_LOCATION = "Melaka, Malaysia";
-export const STUDIO_EMAIL = "hello@atelierruang.com";
+export const STUDIO_EMAIL = "gohhuijia230904@gmail.com";
 
 export const WHATSAPP_NUMBER =
-  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g, "") || "60179631558";
+  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g, "") || "60172844181";
 
 export const PROJECT_CATEGORIES: readonly ("All" | ProjectCategory)[] = [
   "All",
