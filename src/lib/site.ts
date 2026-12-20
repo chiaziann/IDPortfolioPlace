@@ -1,8 +1,8 @@
 import type { ProjectCategory } from "@/types/database";
 
-export const STUDIO_NAME = "Atelier Ruang";
+export const STUDIO_NAME = "HJ Interior";
 export const STUDIO_TAGLINE = "Quiet Architecture & Timeless Interiors";
-export const STUDIO_LOCATION = "Kuala Lumpur, Malaysia";
+export const STUDIO_LOCATION = "Melaka, Malaysia";
 export const STUDIO_EMAIL = "hello@atelierruang.com";
 
 export const WHATSAPP_NUMBER =

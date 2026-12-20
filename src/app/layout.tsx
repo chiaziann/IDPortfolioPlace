@@ -4,7 +4,7 @@ import { Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
-import { STUDIO_NAME, STUDIO_TAGLINE } from "@/lib/site";
+import { STUDIO_LOCATION, STUDIO_NAME, STUDIO_TAGLINE } from "@/lib/site";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   variable: "--font-plus-jakarta-sans",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     default: `${STUDIO_NAME} — Interior Architecture & Design`,
     template: `%s | ${STUDIO_NAME}`,
   },
-  description: `${STUDIO_TAGLINE}. Residential and commercial interior design portfolio based in Kuala Lumpur, Malaysia.`,
+  description: `${STUDIO_TAGLINE}. Residential and commercial interior design portfolio based in ${STUDIO_LOCATION}.`,
 };
 
 export default function RootLayout({

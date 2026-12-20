@@ -139,7 +139,7 @@ export default function ContactPage({
                 </p>
                 <p className="mt-1 text-foreground">{STUDIO_LOCATION}</p>
                 <p className="mt-1 text-xs text-muted">
-                  By appointment only · Serving Klang Valley &amp; nationwide
+                  By appointment only · Serving Melaka &amp; nationwide
                 </p>
               </div>
             </div>
